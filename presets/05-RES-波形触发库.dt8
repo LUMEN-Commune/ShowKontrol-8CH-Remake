@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Setup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Osc>
+    <Host>127.0.0.1</Host>
+    <Local>127.0.0.1</Local>
+    <Allow>127.0.0.1</Allow>
+    <ResHost>127.0.0.1</ResHost>
+    <Port>9000</Port>
+    <Listen>9001</Listen>
+    <ResPort>7000</ResPort>
+    <Tx>false</Tx>
+    <Rx>false</Rx>
+    <Res>true</Res>
+    <LiveRemote>false</LiveRemote>
+    <ResText>true</ResText>
+    <ResThru>false</ResThru>
+    <ResAll>false</ResAll>
+    <ResFit>true</ResFit>
+    <ResPath>/composition/layers/1/clips/1/video/effects/textblock/effect/text/params/lines</ResPath>
+    <ResValue>s:{title}</ResValue>
+    <Send />
+    <Receive />
+  </Osc>
+  <BookMode>1</BookMode>
+  <Version>1</Version>
+  <Split>4</Split>
+  <RateIndex>1</RateIndex>
+  <Selected>0</Selected>
+  <All>false</All>
+  <Art>true</Art>
+  <Ltc>false</Ltc>
+  <Midi>false</Midi>
+  <Locate>true</Locate>
+  <TcOut>false</TcOut>
+  <TimeA>127.0.0.1</TimeA>
+  <TimeB>127.0.0.1</TimeB>
+  <Gain>-18</Gain>
+  <ArtTrim>0</ArtTrim>
+  <SoundTrim>0</SoundTrim>
+  <MidiTrim>0</MidiTrim>
+  <OutCard />
+  <A>
+    <Mode>1</Mode>
+    <Card />
+    <Filter />
+    <ReadGrids>true</ReadGrids>
+    <Approx>false</Approx>
+  </A>
+  <B>
+    <Mode>1</Mode>
+    <Card />
+    <Filter />
+    <ReadGrids>true</ReadGrids>
+    <Approx>false</Approx>
+  </B>
+  <Routes>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>0</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>1</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>2</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>3</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>4</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>5</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>6</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>7</Stream>
+    </LaneOptions>
+    <LaneOptions>
+      <Target>127.0.0.1</Target>
+      <Audio />
+      <Midi />
+      <Stream>8</Stream>
+    </LaneOptions>
+  </Routes>
+  <Base>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+    <BaseTime>
+      <Start>00:00:00:00</Start>
+      <Label />
+      <Fine>0</Fine>
+    </BaseTime>
+  </Base>
+</Setup>

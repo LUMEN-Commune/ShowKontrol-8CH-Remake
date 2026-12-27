@@ -1,0 +1,372 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Composition name="Composition" numDecks="1" currentDeckIndex="0" numLayers="3" numColumns="6" compositionIsRelative="0" uniqueId="1798342700242">
+  <versionInfo name="Resolume Arena" majorVersion="7" minorVersion="23" microVersion="2" revision="51094" />
+  <CompositionInfo width="1280" description="Silent OSC title and scene test" height="720" name="DT8-OSC-Test">
+    <DeckInfo closed="0" id="17983423998462" name="01   OSC LAB" />
+  </CompositionInfo>
+  <Params name="Params">
+    <Param value="DT8-OSC-Test" default="" T="STRING" name="Name" />
+    <ParamChoice default="1" storeChoices="0" value="0" name="Beat Snap" />
+  </Params>
+  <AudioTrack name="AudioTrack">
+    <AudioEffectChain name="AudioEffectChain" />
+  </AudioTrack>
+  <VideoTrack name="VideoTrack">
+    <Params name="Params">
+      <ParamRange name="Width" T="DOUBLE" default="1920" value="1280">
+        <PhaseSourceStatic name="PhaseSourceStatic" />
+      </ParamRange>
+      <ParamRange name="Height" T="DOUBLE" default="1080" value="720">
+        <PhaseSourceStatic name="PhaseSourceStatic" />
+      </ParamRange>
+    </Params>
+    <RenderPass name="RenderPassChain">
+      <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998485" baseType="Effect">
+        <View name="View" folded="1" bCanBeDisabled="0" bCanBeRemoved="0" />
+      </RenderPass>
+    </RenderPass>
+  </VideoTrack>
+  <Layer name="Layer" uniqueId="17983423998486" layerIndex="0">
+    <ClipTransition name="ClipTransition" />
+    <LayerView name="LayerView" foldedControl="0">
+      <FoldParams name="FoldParams" />
+    </LayerView>
+    <AudioTrack name="AudioTrack">
+      <AudioEffectChain name="AudioEffectChain" />
+    </AudioTrack>
+    <VideoTrack name="VideoTrack">
+      <Params name="Params">
+        <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+        <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+      </Params>
+      <RenderPass name="RenderPassChain">
+        <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998487" baseType="Effect">
+          <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+        </RenderPass>
+      </RenderPass>
+      <ChoosableMixer name="Blend">
+        <VideoMixerStateID uniqueId="17983423998488" />
+        <RenderPass name="Add" type="Add" uniqueTypeId="A005" uniqueId="17983423998489" baseType="Mixer" />
+      </ChoosableMixer>
+      <ChoosableMixer name="Transition">
+        <Params name="Params">
+          <ParamChoice name="Blend Mode" T="UINT64" default="0" value="67464115" storeChoices="0" />
+        </Params>
+        <VideoMixerStateID uniqueId="17983423998490" />
+        <RenderPass name="Alpha" type="Alpha" uniqueTypeId="A006" uniqueId="17983423998491" baseType="Mixer" />
+      </ChoosableMixer>
+    </VideoTrack>
+    <Params name="Params">
+      <Param value="OSC TITLE" default="" T="STRING" name="Name" />
+    </Params>
+  </Layer>
+  <Layer name="Layer" uniqueId="17983423998492" layerIndex="1">
+    <ClipTransition name="ClipTransition" />
+    <LayerView name="LayerView" foldedControl="0">
+      <FoldParams name="FoldParams" />
+    </LayerView>
+    <AudioTrack name="AudioTrack">
+      <AudioEffectChain name="AudioEffectChain" />
+    </AudioTrack>
+    <VideoTrack name="VideoTrack">
+      <Params name="Params">
+        <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+        <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+      </Params>
+      <RenderPass name="RenderPassChain">
+        <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998493" baseType="Effect">
+          <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+        </RenderPass>
+      </RenderPass>
+      <ChoosableMixer name="Blend">
+        <VideoMixerStateID uniqueId="17983423998494" />
+        <RenderPass name="Add" type="Add" uniqueTypeId="A005" uniqueId="17983423998495" baseType="Mixer" />
+      </ChoosableMixer>
+      <ChoosableMixer name="Transition">
+        <Params name="Params">
+          <ParamChoice name="Blend Mode" T="UINT64" default="0" value="67464115" storeChoices="0" />
+        </Params>
+        <VideoMixerStateID uniqueId="17983423998496" />
+        <RenderPass name="Alpha" type="Alpha" uniqueTypeId="A006" uniqueId="17983423998497" baseType="Mixer" />
+      </ChoosableMixer>
+    </VideoTrack>
+    <Params name="Params">
+      <Param value="VIDEO A / B" default="" T="STRING" name="Name" />
+    </Params>
+  </Layer>
+  <Layer name="Layer" uniqueId="17983423998498" layerIndex="2">
+    <ClipTransition name="ClipTransition" />
+    <LayerView name="LayerView" foldedControl="0">
+      <FoldParams name="FoldParams" />
+    </LayerView>
+    <AudioTrack name="AudioTrack">
+      <AudioEffectChain name="AudioEffectChain" />
+    </AudioTrack>
+    <VideoTrack name="VideoTrack">
+      <Params name="Params">
+        <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+        <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+          <PhaseSourceStatic name="PhaseSourceStatic" />
+        </ParamRange>
+      </Params>
+      <RenderPass name="RenderPassChain">
+        <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998499" baseType="Effect">
+          <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+        </RenderPass>
+      </RenderPass>
+      <ChoosableMixer name="Blend">
+        <VideoMixerStateID uniqueId="17983423998500" />
+        <RenderPass name="Add" type="Add" uniqueTypeId="A005" uniqueId="17983423998501" baseType="Mixer" />
+      </ChoosableMixer>
+      <ChoosableMixer name="Transition">
+        <Params name="Params">
+          <ParamChoice name="Blend Mode" T="UINT64" default="0" value="67464115" storeChoices="0" />
+        </Params>
+        <VideoMixerStateID uniqueId="17983423998502" />
+        <RenderPass name="Alpha" type="Alpha" uniqueTypeId="A006" uniqueId="17983423998503" baseType="Mixer" />
+      </ChoosableMixer>
+    </VideoTrack>
+    <Params name="Params">
+      <Param value="SPARE" default="" T="STRING" name="Name" />
+    </Params>
+  </Layer>
+  <TempoController name="TempoController">
+    <Params name="Params">
+      <ParamRange name="Tempo" T="DOUBLE" default="120" value="128">
+        <PhaseSourceStatic name="PhaseSourceStatic" />
+      </ParamRange>
+    </Params>
+  </TempoController>
+  <Deck closed="0" name="Deck" numLayers="3" numColumnsWithContent="2" numLayersWithContent="2" uniqueId="17983423998462" deckIndex="0" numColumns="6">
+    <Params name="Params">
+      <Param value="01   OSC LAB" default="empty" T="STRING" name="Name" />
+    </Params>
+    <Column uniqueId="17983423998504" columnIndex="0" />
+    <Clip name="Clip" uniqueId="17983423998505" layerIndex="0" columnIndex="0">
+      <Params name="Params">
+        <Param name="Name" T="STRING" default="" value="OSC TITLE" />
+        <ParamChoice name="TransportType" default="0" value="0" storeChoices="0" />
+      </Params>
+      <Transport name="Transport">
+        <Params name="Params">
+          <ParamRange name="Position" T="DOUBLE" default="0" value="0">
+            <DurationSource name="DurationSource" />
+            <PhaseSourceTransportTimeline name="PhaseSourceTransportTimeline" phase="0" defaultBeatsDuration="8">
+              <Params name="Params">
+                <ParamRange name="Max Distance" altName="Distance" T="DOUBLE" default="5" value="2">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+                <ParamRange name="BPM" T="DOUBLE" default="120" value="120">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+              </Params>
+              <Beats_double name="Beats_double" numManualBeats="8" detectedTempo="-1" />
+            </PhaseSourceTransportTimeline>
+            <ValueRange name="minMax" min="0" max="5000" />
+          </ParamRange>
+        </Params>
+      </Transport>
+      <ClipView name="ClipView">
+        <FoldParams name="FoldParams" />
+      </ClipView>
+      <VideoTrack name="VideoTrack">
+        <Params name="Params">
+          <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <Param name="RScale" T="BOOL" default="1" value="1" />
+          <Param name="GScale" T="BOOL" default="1" value="1" />
+          <Param name="BScale" T="BOOL" default="1" value="1" />
+          <Param name="AScale" T="BOOL" default="1" value="1" />
+        </Params>
+        <RenderPass name="RenderPassChain">
+          <RenderPass storage="0" name="TextBlock" type="DryWetEffect" uniqueTypeId="920556808353999712" uniqueId="17983423998506" baseType="DryWetEffect">
+            <RenderPass name="TextBlock" type="TextBlock" uniqueTypeId="920556808353999712" uniqueId="17983423998507" baseType="Effect" dwType="Effect">
+              <Params name="Params">
+                <ParamText name="Text" T="STRING" default="Resolume" value="READY">
+                  <Params name="Params">
+                    <Param name="Lines" T="STRING" default="Resolume" value="READY" />
+                  </Params>
+                </ParamText>
+                <ParamChoice name="Font" T="STRING" default="Arial" value="Microsoft YaHei" storeChoices="0" />
+                <ParamColor name="Color" T="COLOR" default="4294967295" value="4294967295" channelmode="2" paletteEnabled="0" color="4294967295" interpolated="0" />
+                <ParamColor name="Outline Color" T="COLOR" default="4278190335" value="4278190335" channelmode="2" paletteEnabled="0" color="4278190335" interpolated="0" />
+              </Params>
+            </RenderPass>
+            <ChoosableMixer name="Mixer">
+              <VideoMixerStateID uniqueId="17983423998508" />
+              <RenderPass name="Alpha" type="Alpha" uniqueTypeId="A006" uniqueId="17983423998509" baseType="Mixer" />
+            </ChoosableMixer>
+          </RenderPass>
+          <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998510" baseType="Effect">
+            <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+          </RenderPass>
+        </RenderPass>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998511" />
+        </ChoosableMixer>
+        <PrimarySource>
+          <VideoSource name="VideoSource" width="1280" height="720" type="CompositionRouterVideoSource" />
+        </PrimarySource>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998512" />
+        </ChoosableMixer>
+      </VideoTrack>
+    </Clip>
+    <Clip name="Clip" uniqueId="17983423998513" layerIndex="1" columnIndex="0">
+      <PreloadData>
+        <VideoFile value="A-Sky.mp4" />
+      </PreloadData>
+      <Params name="Params">
+        <Param name="Name" T="STRING" default="A-Sky" value="A-Sky" />
+        <ParamChoice name="TransportType" default="0" value="0" storeChoices="0" />
+      </Params>
+      <Transport name="Transport">
+        <Params name="Params">
+          <ParamRange name="Position" T="DOUBLE" default="0" value="0">
+            <DurationSource name="DurationSource" defaultDuration="5s" />
+            <PhaseSourceTransportTimeline name="PhaseSourceTransportTimeline" phase="0" defaultMillisecondsDuration="5000" defaultBeatsDuration="16">
+              <Params name="Params">
+                <ParamRange name="Max Distance" altName="Distance" T="DOUBLE" default="8.0000000000000017764" value="2">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+                <ParamRange name="BPM" T="DOUBLE" default="120" value="120">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+              </Params>
+              <Beats_double name="Beats_double" numManualBeats="16" detectedTempo="-1" />
+            </PhaseSourceTransportTimeline>
+            <ValueRange name="minMax" min="0" max="5000" />
+          </ParamRange>
+        </Params>
+      </Transport>
+      <ClipView name="ClipView">
+        <FoldParams name="FoldParams" />
+      </ClipView>
+      <VideoTrack name="VideoTrack">
+        <Params name="Params">
+          <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <Param name="RScale" T="BOOL" default="1" value="1" />
+          <Param name="GScale" T="BOOL" default="1" value="1" />
+          <Param name="BScale" T="BOOL" default="1" value="1" />
+          <Param name="AScale" T="BOOL" default="0" value="0" />
+        </Params>
+        <RenderPass name="RenderPassChain">
+          <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998514" baseType="Effect">
+            <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+          </RenderPass>
+        </RenderPass>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998515" />
+        </ChoosableMixer>
+        <PrimarySource>
+          <VideoSource name="VideoSource" width="1280" height="720" type="VideoFormatReaderSource">
+            <VideoFormatReaderSource fileName="A-Sky.mp4" />
+          </VideoSource>
+        </PrimarySource>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998516" />
+        </ChoosableMixer>
+      </VideoTrack>
+    </Clip>
+    <Clip name="Clip" uniqueId="17983423998517" layerIndex="2" columnIndex="0" />
+    <Column uniqueId="17983423998518" columnIndex="1" />
+    <Clip name="Clip" uniqueId="17983423998519" layerIndex="0" columnIndex="1" />
+    <Clip name="Clip" uniqueId="17983423998520" layerIndex="1" columnIndex="1">
+      <PreloadData>
+        <VideoFile value="B-Coast.mp4" />
+      </PreloadData>
+      <Params name="Params">
+        <Param name="Name" T="STRING" default="B-Coast" value="B-Coast" />
+        <ParamChoice name="TransportType" default="0" value="0" storeChoices="0" />
+      </Params>
+      <Transport name="Transport">
+        <Params name="Params">
+          <ParamRange name="Position" T="DOUBLE" default="0" value="0">
+            <DurationSource name="DurationSource" defaultDuration="5s" />
+            <PhaseSourceTransportTimeline name="PhaseSourceTransportTimeline" phase="0" defaultMillisecondsDuration="5000" defaultBeatsDuration="16">
+              <Params name="Params">
+                <ParamRange name="Max Distance" altName="Distance" T="DOUBLE" default="8.0000000000000017764" value="2">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+                <ParamRange name="BPM" T="DOUBLE" default="120" value="120">
+                  <PhaseSourceStatic name="PhaseSourceStatic" />
+                </ParamRange>
+              </Params>
+              <Beats_double name="Beats_double" numManualBeats="16" detectedTempo="-1" />
+            </PhaseSourceTransportTimeline>
+            <ValueRange name="minMax" min="0" max="5000" />
+          </ParamRange>
+        </Params>
+      </Transport>
+      <ClipView name="ClipView">
+        <FoldParams name="FoldParams" />
+      </ClipView>
+      <VideoTrack name="VideoTrack">
+        <Params name="Params">
+          <ParamRange name="Width" T="DOUBLE" default="1280" value="1280">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <ParamRange name="Height" T="DOUBLE" default="720" value="720">
+            <PhaseSourceStatic name="PhaseSourceStatic" />
+          </ParamRange>
+          <Param name="RScale" T="BOOL" default="1" value="1" />
+          <Param name="GScale" T="BOOL" default="1" value="1" />
+          <Param name="BScale" T="BOOL" default="1" value="1" />
+          <Param name="AScale" T="BOOL" default="0" value="0" />
+        </Params>
+        <RenderPass name="RenderPassChain">
+          <RenderPass storage="0" name="Transform" type="TransformEffect" uniqueTypeId="17122039101699797593" uniqueId="17983423998521" baseType="Effect">
+            <View name="View" bCanBeDisabled="0" bCanBeRemoved="0" />
+          </RenderPass>
+        </RenderPass>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998522" />
+        </ChoosableMixer>
+        <PrimarySource>
+          <VideoSource name="VideoSource" width="1280" height="720" type="VideoFormatReaderSource">
+            <VideoFormatReaderSource fileName="B-Coast.mp4" />
+          </VideoSource>
+        </PrimarySource>
+        <ChoosableMixer name="Blend">
+          <VideoMixerStateID uniqueId="17983423998523" />
+        </ChoosableMixer>
+      </VideoTrack>
+    </Clip>
+    <Clip name="Clip" uniqueId="17983423998524" layerIndex="2" columnIndex="1" />
+    <Column uniqueId="17983423998525" columnIndex="2" />
+    <Clip name="Clip" uniqueId="17983423998526" layerIndex="0" columnIndex="2" />
+    <Clip name="Clip" uniqueId="17983423998527" layerIndex="1" columnIndex="2" />
+    <Clip name="Clip" uniqueId="17983423998528" layerIndex="2" columnIndex="2" />
+    <Column uniqueId="17983423998529" columnIndex="3" />
+    <Clip name="Clip" uniqueId="17983423998530" layerIndex="0" columnIndex="3" />
+    <Clip name="Clip" uniqueId="17983423998531" layerIndex="1" columnIndex="3" />
+    <Clip name="Clip" uniqueId="17983423998532" layerIndex="2" columnIndex="3" />
+    <Column uniqueId="17983423998533" columnIndex="4" />
+    <Clip name="Clip" uniqueId="17983423998534" layerIndex="0" columnIndex="4" />
+    <Clip name="Clip" uniqueId="17983423998535" layerIndex="1" columnIndex="4" />
+    <Clip name="Clip" uniqueId="17983423998536" layerIndex="2" columnIndex="4" />
+    <Column uniqueId="17983423998537" columnIndex="5" />
+    <Clip name="Clip" uniqueId="17983423998538" layerIndex="0" columnIndex="5" />
+    <Clip name="Clip" uniqueId="17983423998539" layerIndex="1" columnIndex="5" />
+    <Clip name="Clip" uniqueId="17983423998540" layerIndex="2" columnIndex="5" />
+  </Deck>
+</Composition>

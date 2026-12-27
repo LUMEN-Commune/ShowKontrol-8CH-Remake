@@ -1,0 +1,9 @@
+# Preserve the exact bytes of the tested Windows sources, templates and media.
+* -text
+*.png binary
+*.mp4 binary
+*.ico binary
+*.zip binary
+*.md text eol=lf
+*.svg text eol=lf
+
