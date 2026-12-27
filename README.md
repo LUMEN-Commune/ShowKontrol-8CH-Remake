@@ -4,7 +4,7 @@
 
 **DeckTime 8** 是一款用于 DJ 演出、灯光和视频联动的 Windows 工具。它能同时监看 8 台碟机，跟随选中的一路送出时间码，也能让八路分别输出。把素材切换标在歌曲波形上，换机位后，只要完整歌名和曲长一致，就会自动匹配这首歌的触发库。
 
-**[下载 Windows x64 运行包](https://raw.githubusercontent.com/LUMEN-Commune/ShowKontrol-8CH-Remake/v1.3.0/downloads/DeckTime8-v1.3.0-Windows-x64.zip)**　·　[配置指南](docs/configuration.md)　·　[OSC 指令](docs/osc.md)　·　[演示工程](RES-Lab/README.md)　·　[编译源码](docs/build.md)
+**[下载 Windows x64 运行包](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/download/v1.3.0/DeckTime8-v1.3.0-Windows-x64.zip)**　·　[版本说明](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/tag/v1.3.0)　·　[配置指南](docs/configuration.md)　·　[OSC 指令](docs/osc.md)　·　[演示工程](RES-Lab/README.md)　·　[编译源码](docs/build.md)
 
 > 独立开发的非官方实现，参考 ShowKontrol 的演出工作流程。使用自己的程序和示例素材，不包含 ShowKontrol、先锋或 Resolume 的安装程序、授权文件或音乐。
 
@@ -67,5 +67,5 @@ Windows 10 / 11 x64，需 .NET Framework 4.8。下载上面的运行包，完整
 
 > **LTC 是时间码信号。** 只能接专用线路，不能送进耳机或扩声总线。首次测试请断开舞台输出。主窗口按 **Esc** 请求停止 OSC 和时码，并在接收端确认停止。
 
-预编译文件没有商业代码签名。下载后可对照 [SHA-256](downloads/SHA256SUMS.txt)。选择 GitHub 的 Code → Download ZIP 会下载仓库快照，直接运行请用本页顶部的 Windows 包。
+预编译文件没有商业代码签名。下载后可对照 [SHA-256](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/download/v1.3.0/SHA256SUMS.txt)。选择 GitHub 的 Code → Download ZIP 会下载仓库快照，直接运行请用本页顶部的 Windows 包。
 

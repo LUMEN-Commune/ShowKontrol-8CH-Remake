@@ -34,6 +34,12 @@ test/verify-*/
 test/checks-*/
 test/extra/*/run-*/
 test/extra/*/audio-*/
-!presets/*.dt8
+*.csv
+!demo-4x4.csv
+!presets/01-RES-单路歌名.dt8
+!presets/02-RES-八路歌名.dt8
+!presets/03-RES-按歌切素材.dt8
+!presets/04-RES-接收转发.dt8
+!presets/05-RES-波形触发库.dt8
 !presets/05-波形联调.dt8lib
 
