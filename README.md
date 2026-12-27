@@ -1,14 +1,32 @@
-<img src="docs/images/decktime.svg" alt="DeckTime 8" width="100%">
-
 # ShowKontrol 复刻 · 8 通道版
+
+**DeckTime 8　|　v1.3.0**　·　**[下载 Windows x64 运行包](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/download/v1.3.0/DeckTime8-v1.3.0-Windows-x64.zip)**　·　[软件画面](#软件画面)　·　[配置指南](docs/configuration.md)　·　[版本说明](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/tag/v1.3.0)
+
+[![八路监看，四台 A 组与四台 B 组同时显示标题、播放位置、波形和 BPM](docs/images/01-monitor.png)](docs/images/01-monitor.png)
+
+**八路监看主界面**　A1–A4 与 B1–B4 同时读取。画面中可直接查看歌名、时码、波形、BPM、播放状态与选中机位。点击截图可看原图。
 
 **DeckTime 8** 是一款用于 DJ 演出、灯光和视频联动的 Windows 工具。它能同时监看 8 台碟机，跟随选中的一路送出时间码，也能让八路分别输出。把素材切换标在歌曲波形上，换机位后，只要完整歌名和曲长一致，就会自动匹配这首歌的触发库。
 
-**[下载 Windows x64 运行包](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/download/v1.3.0/DeckTime8-v1.3.0-Windows-x64.zip)**　·　[版本说明](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/tag/v1.3.0)　·　[配置指南](docs/configuration.md)　·　[OSC 指令](docs/osc.md)　·　[演示工程](RES-Lab/README.md)　·　[编译源码](docs/build.md)
-
 > 独立开发的非官方实现，参考 ShowKontrol 的演出工作流程。使用自己的程序和示例素材，不包含 ShowKontrol、先锋或 Resolume 的安装程序、授权文件或音乐。
 
-![八路监看，四台 A 组与四台 B 组同时显示标题、播放位置、波形和 BPM](docs/images/01-monitor.png)
+## 软件画面
+
+### 八路监看 → 模拟换歌 → 波形打点
+
+[![11.5 秒演示，八路时码前进、A1 切到天空之下、波形播放头经过第 3 秒与第 6.5 秒](docs/images/09-demo.gif)](docs/images/09-demo.gif)
+
+[播放原始动图](docs/images/09-demo.gif)　·　[波形打点高清图](docs/images/02-waveform.png)　·　[Resolume 联调效果](docs/images/08-live.png)　·　[浏览所有截图](docs/images/)
+
+| 歌曲触发库 | Resolume 字幕与素材 |
+| --- | --- |
+| [![同名同曲长自动匹配歌曲库](docs/images/03-library.png)](docs/images/03-library.png) | [![中文歌名和文字特效](docs/images/07-resolume.png)](docs/images/07-resolume.png) |
+| **双网卡信号接入** | **八路时码输出** |
+| [![选择两组输入](docs/images/04-inputs.png)](docs/images/04-inputs.png) | [![八路路由](docs/images/05-timecode.png)](docs/images/05-timecode.png) |
+| **双向 OSC 规则** | **波形上的多个时间点** |
+| [![发送规则、歌名匹配与参数](docs/images/06-osc.png)](docs/images/06-osc.png) | [![同刻多条触发](docs/images/02-waveform.png)](docs/images/02-waveform.png) |
+
+[安装与接线](docs/configuration.md)　·　[OSC 指令](docs/osc.md)　·　[无声演示工程](RES-Lab/README.md)　·　[编译源码](docs/build.md)
 
 ## 解压后先试一次换歌
 
@@ -50,17 +68,6 @@ Windows 10 / 11 x64，需 .NET Framework 4.8。下载上面的运行包，完整
 | 歌名与波形 | 简体、繁体、中英混排。支持本地音频、传统设备库和分析文件 |
 | OSC | 双向收发、自定义参数、事件映射、字幕转发和按层触发素材 |
 
-<details>
-<summary><b>查看接入、输出、歌曲库和 Resolume 设置截图</b></summary>
-
-| 信号接入 | 时码输出 |
-| --- | --- |
-| [![选择两组输入](docs/images/04-inputs.png)](docs/images/04-inputs.png) | [![八路路由](docs/images/05-timecode.png)](docs/images/05-timecode.png) |
-| **歌曲触发库** | **RES 转发** |
-| [![同歌名同曲长匹配](docs/images/03-library.png)](docs/images/03-library.png) | [![中文歌名和文字特效](docs/images/07-resolume.png)](docs/images/07-resolume.png) |
-
-</details>
-
 ## 验证和使用边界
 
 1.3.0 已用模拟碟机在 Resolume Arena 7.23.2 上验证中文标题、换歌切素材和波形多点触发。另做了八路 ArtTimeCode 回环、独立 LTC 与 MTC 解码、公开碟机报文回放。实际八台碟机、现场交换机、声卡和 MIDI 端口请在演出前单独联排。
@@ -69,3 +76,4 @@ Windows 10 / 11 x64，需 .NET Framework 4.8。下载上面的运行包，完整
 
 预编译文件没有商业代码签名。下载后可对照 [SHA-256](https://github.com/LUMEN-Commune/ShowKontrol-8CH-Remake/releases/download/v1.3.0/SHA256SUMS.txt)。选择 GitHub 的 Code → Download ZIP 会下载仓库快照，直接运行请用本页顶部的 Windows 包。
 
+<img src="docs/images/decktime.svg" alt="DeckTime 8" width="100%">
